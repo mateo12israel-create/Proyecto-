@@ -20,7 +20,7 @@ Desarrollar una herramienta sencilla y funcional que permita a pequeños comerci
 | 6 | Mostrar inventario | Muestra un listado completo de todos los productos registrados |
 
 ## 📅 Fecha de entrega
-4 de diciembre de 2026
+15 de diciembre de 2026
 
 ## 🛠️ Tecnologías utilizadas
 - Lenguaje: Python 3
