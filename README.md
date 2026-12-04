@@ -3,7 +3,7 @@
 ## 📌 Nombre del proyecto
 El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas
 
-## 👥 Nombre
+## 👥 Integrantes
 - Mateo Benavides
 
 ## 🎯 Objetivo del sistema
