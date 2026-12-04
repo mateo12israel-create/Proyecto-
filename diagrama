@@ -1,0 +1,7 @@
+Inicio → Mostrar menú principal → Usuario selecciona opción
+    ↓
+Opción válida → Ejecutar función correspondiente → Mostrar resultado
+    ↓
+Volver al menú principal
+    ↓
+Opción "Salir" → Finalizar programa
