@@ -3,8 +3,8 @@
 ## 📌 Nombre del proyecto
 El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas
 
-## 👥 Integrantes
-- [Tu nombre aquí]
+## 👥 Nombre
+- Mateo Benavides
 
 ## 🎯 Objetivo del sistema
 Desarrollar una herramienta sencilla y funcional que permita a pequeños comercios gestionar su inventario y registrar ventas de forma organizada, sin necesidad de conocimientos técnicos avanzados ni costos adicionales.
